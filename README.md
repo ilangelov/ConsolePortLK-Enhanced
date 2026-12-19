@@ -1,3 +1,15 @@
+# ConsolePortLK Enhanced · DualSense for AzerothCore
+
+[Setup in English](DualSense/README.md) · [Инструкции на български](DualSense/README.bg.md) · [Steam Input](DualSense/SteamInput) · [Server patch](DualSense/AzerothCore/iloot-solo.patch)
+
+This fork of [SuttonX/ConsolePortLK-Enhanced](https://github.com/SuttonX/ConsolePortLK-Enhanced/tree/b28decbd4f5b043d13ad186709c2c2e5404f23e4) adds a PS5 DualSense layout for Steam Input, a Linux template installer and an in-game guide under **/cp help → Controller → DualSense**. Existing bindings stay intact.
+
+On a compatible AzerothCore server, **L1** opens NPC dialogue or collects eligible loot from one nearby personal kill. **R1** targets the nearest enemy. The optional server patch adds `.iloot` to [Talotan/mod-interact-key](https://github.com/Talotan/mod-interact-key) and leaves `.interact` available. Group loot still requires the usual controls.
+
+For this fork, use the [installation guide](DualSense/README.md) and the files in this branch. The release ZIPs, Xbox mapping and testing notes below describe SuttonX's upstream edition.
+
+---
+
 ![ConsolePortLK Enhanced: Controller Support and Improved Bars and Cooldowns for WotLK 3.3.5a](assets/banner.png)
 
 # ConsolePortLK Enhanced: WoW WotLK 3.3.5a Controller Addon
@@ -6,7 +18,7 @@
 
 An enhanced fork of [leoaviana’s ConsolePortLK](https://github.com/leoaviana/ConsolePortLK), based on the original WotLK backport. It retains the original controller interface and adds improvements to cooldown displays, action-bar layouts, settings navigation, and saved layout preferences. ConsolePortLK itself backports [Sebastian Lindfors’s ConsolePort](https://github.com/seblindfors/ConsolePort).
 
-This fork is maintained by [SuttonX](https://github.com/SuttonX). Please report Enhanced-specific issues here rather than to the original ConsolePort project. Original authorship and the Artistic License 2.0 are preserved.
+The upstream Enhanced edition is maintained by [SuttonX](https://github.com/SuttonX). Please report issues specific to the DualSense integration to the maintainer of this fork. Original authorship and the Artistic License 2.0 are preserved.
 
 ## Controller mapper required
 
@@ -115,11 +127,11 @@ See [CHANGELOG.md](CHANGELOG.md) for technical details and [UPSTREAM-CHANGES.md]
 
 ## Installation
 
-Download the ready-to-install [ConsolePortLK-Enhanced.zip](https://github.com/SuttonX/ConsolePortLK-Enhanced/releases/latest/download/ConsolePortLK-Enhanced.zip). The release asset keeps this filename across versions.
+[Download the DualSense fork (ZIP)](https://github.com/ilangelov/ConsolePortLK-Enhanced/archive/refs/heads/master.zip). Extract it first, open the repository folder and use the eight ConsolePort folders listed in the [setup guide](DualSense/README.md). Back up your AddOns and WTF folders before upgrading. [SuttonX’s release](https://github.com/SuttonX/ConsolePortLK-Enhanced/releases/latest) contains the original Enhanced edition.
 
 ### Updating an existing Enhanced installation
 
-Fully close WoW, download the latest install ZIP, and replace all eight ConsolePort addon folders.  **Keep your ConsolePort SavedVariables** to preserve your bindings, calibration, and layouts.  Any release-specific migration instructions belong in the [release notes](https://github.com/SuttonX/ConsolePortLK-Enhanced/releases/latest).
+Fully close WoW, download the DualSense fork ZIP above, and replace all eight ConsolePort addon folders.  **Keep your ConsolePort SavedVariables** to preserve your bindings, calibration, and layouts.  Any release-specific migration instructions belong in the [release notes](https://github.com/SuttonX/ConsolePortLK-Enhanced/releases/latest).
 
 **Updating Enhanced: SavedVariables KEEP; CLIENT RESTART.**
 
@@ -128,10 +140,10 @@ Fully close WoW, download the latest install ZIP, and replace all eight ConsoleP
 **For your first installation of ConsolePortLK Enhanced, remove all previous ConsolePort / ConsolePortLK addon folders and their saved settings before installing Enhanced.** Existing saved bindings and settings can override Enhanced's fresh defaults.
 
 1. **Fully close WoW.**
-2. In `World of Warcraft/Interface/AddOns/`, delete all addon folders belonging to previous ConsolePort or ConsolePortLK installations, including their modules and any renamed copies. The standard folders are `ConsolePort`, `ConsolePortAdvanced`, `ConsolePortBar`, `ConsolePortHelp`, `ConsolePortKeyboard`, `ConsolePortLoader`, `ConsolePortUI_Loot`, and `ConsolePortUI_Menu`.
-3. Delete all ConsolePort / ConsolePortLK SavedVariables files, including `.lua` and `.lua.bak` copies, from **both your account and character SavedVariables folders**: `WTF/Account/ACCOUNT/SavedVariables/` and `WTF/Account/ACCOUNT/REALM/CHARACTER/SavedVariables/`. Replace ACCOUNT, REALM, and CHARACTER with your actual folder names. Remove only ConsolePort-related files (normally `ConsolePort*.lua` and `ConsolePort*.lua.bak`). Repeat for every account and character that used the previous addon. **Do not delete unrelated settings or the entire WTF folder.**
-4. Download the install ZIP attached to this fork's GitHub release. GitHub's automatic “Source code” ZIP contains a repository parent folder; it is not the ready-to-install archive.
-5. Extract the eight addon folders directly into `World of Warcraft/Interface/AddOns/`.
+2. In `World of Warcraft/Interface/AddOns/`, move all addon folders belonging to previous ConsolePort or ConsolePortLK installations, including their modules and any renamed copies, to a backup outside AddOns. The standard folders are `ConsolePort`, `ConsolePortAdvanced`, `ConsolePortBar`, `ConsolePortHelp`, `ConsolePortKeyboard`, `ConsolePortLoader`, `ConsolePortUI_Loot`, and `ConsolePortUI_Menu`.
+3. Move all ConsolePort / ConsolePortLK SavedVariables files to a backup outside WTF, including `.lua` and `.lua.bak` copies, from **both your account and character SavedVariables folders**: `WTF/Account/ACCOUNT/SavedVariables/` and `WTF/Account/ACCOUNT/REALM/CHARACTER/SavedVariables/`. Replace ACCOUNT, REALM, and CHARACTER with your actual folder names. Remove only ConsolePort-related files (normally `ConsolePort*.lua` and `ConsolePort*.lua.bak`). Repeat for every account and character that used the previous addon. **Do not delete unrelated settings or the entire WTF folder.**
+4. Extract the DualSense fork ZIP and open the repository folder.
+5. Copy the eight addon folders directly into `World of Warcraft/Interface/AddOns/`.
 6. Configure your preferred controller mapper (for example, GameNative, Steam Input, [AntiMicroX](https://github.com/AntiMicroX/antimicrox), or [WoWPadX](https://github.com/leoaviana/WoWpadX)), connect your controller, and set the desired button/modifier mappings.
 7. Start WoW, enable the modules you need, select your controller preset, and complete calibration.
 
@@ -215,4 +227,4 @@ For Steam Deck/Proton/Wine, consult the [original ConsolePortLK setup guidance](
 - dan-schales: binding-update optimization included through the upstream contribution documented in the development history.
 - [SuttonX](https://github.com/SuttonX): Enhanced development, runtime testing, and maintenance.
 
-Distributed under the existing [Artistic License 2.0](LICENSE). This fork is not affiliated with Blizzard or the original ConsolePort project.
+The addon, including this fork’s help and Steam Input additions, is distributed under the [Artistic License 2.0](LICENSE). The separate [server patch](DualSense/AzerothCore/) follows the [GNU GPL v2](DualSense/AzerothCore/LICENSE) of mod-interact-key. This fork is not affiliated with Blizzard or the original ConsolePort project.
