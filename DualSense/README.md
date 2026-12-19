@@ -53,6 +53,18 @@ If Square takes a screenshot, move Steam's screenshot hotkey off F12 and check W
 
 Each press uses the module's normal target selection. It can open NPC dialogue without a selected target or collect money and eligible items from **one nearby personal kill outside a group**. Inventory limits and loot permissions still apply. Use ordinary right-click for groups, including parties with bots. The original `.interact` remains available.
 
+## Silent Mode
+
+To quiet the chat without rebuilding the server, close WoW and copy the optional [ConsolePortSilent](ConsolePortSilent) folder directly into `Interface/AddOns/`. Check that `Interface/AddOns/ConsolePortSilent/ConsolePortSilent.toc` exists. Start WoW and enable **ConsolePort Silent Mode** in the character selection screen's AddOns list. The filter starts on, with separate preferences for each character.
+
+| Command | Effect |
+| --- | --- |
+| `/cpsilent` | Show the current setting |
+| `/cpsilent off` | Show all interaction messages for troubleshooting |
+| `/cpsilent on` | Hide routine messages again |
+
+The filter recognizes the English empty-corpse confirmation, the no-target message with its radius, and the module's target announcements with distances. It leaves loot, money, dialogue, group restrictions, range errors and inventory warnings visible. It does not change server behavior, key bindings or other players' chat.
+
 ## Server installation
 
 For server operators only. This [patch](AzerothCore/iloot-solo.patch) applies to [Talotan/mod-interact-key at b2d29f3](https://github.com/Talotan/mod-interact-key/tree/b2d29f330f09ef7213c715b42f4499f400904803). It targets AzerothCore with the [Playerbot branch](https://github.com/mod-playerbots/azerothcore-wotlk/tree/Playerbot). Install and enable that module first. Skip this step if `.iloot` already works.

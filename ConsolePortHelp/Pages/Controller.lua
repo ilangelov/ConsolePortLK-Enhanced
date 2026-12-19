@@ -46,6 +46,8 @@ Help:AddPage('DualSense', 'Controller', [[<HTML><BODY>
 		Keep a note of anything already in that slot.<br/><br/>
 		Press L1 near an NPC to interact, or near your own fresh solo kill to collect loot.
 		Use normal right-click for group loot. The server handles one corpse per press.<br/><br/>
+		With the optional ConsolePortSilent addon, use /cpsilent to check Silent Mode.
+		Use /cpsilent off to see routine messages or /cpsilent on to hide them again.<br/><br/>
 		If L1 behaves differently from F7, check the Steam layout. If both keys behave
 		differently from the macro, check the active action bar and disable any
 		Smart Interaction or L1Loot override on L1.
