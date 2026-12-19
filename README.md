@@ -6,6 +6,8 @@ This fork of [SuttonX/ConsolePortLK-Enhanced](https://github.com/SuttonX/Console
 
 On a compatible AzerothCore server, **L1** opens NPC dialogue or collects eligible loot from one nearby personal kill. **R1** targets the nearest enemy. The optional server patch adds `.iloot` to [Talotan/mod-interact-key](https://github.com/Talotan/mod-interact-key) and leaves `.interact` available. Group loot still requires the usual controls.
 
+**[L1 Context preview](DualSense/CONTEXT.md)** adds quest-object selection on one press and a live icon on the .iloot button. It is an optional upgrade with a separate server patch and client addon.
+
 **Optional [Silent Mode](DualSense/README.md#silent-mode)** hides routine interaction messages for your character. Install only the [ConsolePortSilent folder](DualSense/ConsolePortSilent) to add it to an existing setup. Loot, money and error messages stay visible.
 
 For this fork, use the [installation guide](DualSense/README.md) and the files in this branch. The release ZIPs, Xbox mapping and testing notes below describe SuttonX's upstream edition.

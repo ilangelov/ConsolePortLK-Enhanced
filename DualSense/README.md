@@ -53,6 +53,10 @@ If Square takes a screenshot, move Steam's screenshot hotkey off F12 and check W
 
 Each press uses the module's normal target selection. It can open NPC dialogue without a selected target or collect money and eligible items from **one nearby personal kill outside a group**. Inventory limits and loot permissions still apply. Use ordinary right-click for groups, including parties with bots. The original `.interact` remains available.
 
+## L1 Context preview
+
+[Upgrade the existing .iloot setup](CONTEXT.md) to interact with supported quest objects and preview the nearby action on L1. Remove this incremental patch before reversing the base patch.
+
 ## Silent Mode
 
 To quiet the chat without rebuilding the server, close WoW and copy the optional [ConsolePortSilent](ConsolePortSilent) folder directly into `Interface/AddOns/`. Check that `Interface/AddOns/ConsolePortSilent/ConsolePortSilent.toc` exists. Start WoW and enable **ConsolePort Silent Mode** in the character selection screen's AddOns list. The filter starts on, with separate preferences for each character.
